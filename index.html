@@ -1,0 +1,1218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Subash Shrestha | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f8fafc;
+      color: #1e293b;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.5rem 0;
+      flex-wrap: wrap;
+      gap: 1rem;
+      border-bottom: 1px solid #e2e8f0;
+      background: #f8fafc;
+    }
+
+    .logo {
+      font-size: 1.6rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #0f172a;
+    }
+
+    .logo span {
+      color: #3b82f6;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #334155;
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      color: #2563eb;
+    }
+
+    .hero {
+      padding: 4rem 0 3rem 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 3rem;
+    }
+
+    .hero-content {
+      flex: 1;
+    }
+
+    .hero-badge {
+      background: #eef2ff;
+      color: #2563eb;
+      padding: 0.3rem 1rem;
+      border-radius: 40px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      display: inline-block;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-content h1 {
+      font-size: 3.5rem;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+      letter-spacing: -0.02em;
+      color: #0f172a;
+    }
+
+    .highlight {
+      color: #2563eb;
+    }
+
+    .hero-content p {
+      font-size: 1.1rem;
+      color: #475569;
+      max-width: 550px;
+      margin-bottom: 2rem;
+    }
+
+    .hero-avatar {
+      flex: 0.8;
+      display: flex;
+      justify-content: center;
+    }
+
+    .avatar-circle {
+      width: 260px;
+      height: 260px;
+      background: linear-gradient(145deg, #e0e7ff, #ffffff);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+      border: 1px solid #e2e8f0;
+    }
+
+    .avatar-circle img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .avatar-circle i {
+      font-size: 5rem;
+      color: #3b82f6;
+    }
+
+    .static-title {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: #1e40af;
+      margin-bottom: 1rem;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: #2563eb;
+      color: white;
+      padding: 0.8rem 1.8rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      border: none;
+      transition: background 0.2s;
+    }
+
+    .btn-primary:hover {
+      background: #1d4ed8;
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1.5px solid #3b82f6;
+      padding: 0.8rem 1.8rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      color: #2563eb;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: background 0.2s;
+    }
+
+    .btn-outline:hover {
+      background: #eff6ff;
+    }
+
+    section {
+      padding: 4rem 0;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .section-title {
+      font-size: 2.2rem;
+      font-weight: 800;
+      margin-bottom: 2.5rem;
+      letter-spacing: -0.01em;
+      color: #0f172a;
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-title:after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 0;
+      width: 60%;
+      height: 3px;
+      background: #3b82f6;
+      border-radius: 3px;
+    }
+
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .skill-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      padding: 0.7rem 1.5rem;
+      border-radius: 40px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 0.9rem;
+      color: #1e293b;
+      transition: all 0.15s;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.02);
+    }
+
+    .skill-card i {
+      color: #3b82f6;
+      font-size: 1rem;
+    }
+
+    .skill-card:hover {
+      border-color: #3b82f6;
+      background: #f8fafc;
+    }
+
+    .stats-grid {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 2rem;
+      margin-top: 2.5rem;
+    }
+
+    .stat-card {
+      text-align: center;
+      background: white;
+      border: 1px solid #e2e8f0;
+      padding: 1.8rem;
+      border-radius: 1.2rem;
+      min-width: 150px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+    }
+
+    .stat-number {
+      font-size: 2.8rem;
+      font-weight: 800;
+      color: #2563eb;
+    }
+
+    .stat-label {
+      color: #475569;
+      margin-top: 0.5rem;
+      font-weight: 500;
+    }
+
+    .aspiring-note {
+      background: #f1f5f9;
+      border-radius: 1rem;
+      padding: 1.5rem;
+      margin-top: 2rem;
+      border-left: 5px solid #3b82f6;
+      color: #1e293b;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      gap: 2rem;
+    }
+
+    .project-card {
+      background: #ffffff;
+      border-radius: 1.2rem;
+      overflow: hidden;
+      border: 1px solid #e2e8f0;
+      transition: box-shadow 0.2s;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+    }
+
+    .project-card:hover {
+      box-shadow: 0 12px 25px -10px rgba(0, 0, 0, 0.1);
+      border-color: #cbd5e1;
+    }
+
+    .project-img {
+      background: #f1f5f9;
+      height: 180px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #3b82f6;
+    }
+
+    .project-img i {
+      font-size: 3.5rem;
+      opacity: 0.8;
+    }
+
+    .project-info {
+      padding: 1.5rem;
+    }
+
+    .project-info h3 {
+      font-size: 1.3rem;
+      margin-bottom: 0.6rem;
+      font-weight: 700;
+      color: #0f172a;
+      overflow-wrap: anywhere;
+    }
+
+    .project-info p {
+      color: #475569;
+      font-size: 0.9rem;
+      line-height: 1.5;
+      overflow-wrap: anywhere;
+    }
+
+    .project-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin: 1rem 0;
+    }
+
+    .tag {
+      background: #eef2ff;
+      padding: 0.2rem 0.8rem;
+      border-radius: 20px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: #1e40af;
+    }
+
+    .project-link {
+      text-decoration: none;
+      font-weight: 600;
+      color: #2563eb;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      margin-top: 0.6rem;
+      font-size: 0.9rem;
+    }
+
+    .project-link:hover {
+      gap: 0.7rem;
+      color: #1d4ed8;
+    }
+
+    .projects-toggle {
+      display: flex;
+      justify-content: center;
+      margin-top: 2rem;
+    }
+
+    .exp-item {
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 1rem;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      border-left: 5px solid #3b82f6;
+    }
+
+    .exp-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-bottom: 0.3rem;
+      color: #0f172a;
+    }
+
+    .exp-company {
+      color: #475569;
+      font-weight: 500;
+      margin-bottom: 0.75rem;
+      font-size: 0.9rem;
+    }
+
+    .contact-flex {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 3rem;
+      justify-content: space-between;
+      align-items: stretch;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+      flex: 1;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      font-size: 1rem;
+      padding: 0.8rem 1rem;
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 60px;
+      transition: all 0.15s;
+    }
+
+    .contact-item:hover {
+      border-color: #94a3b8;
+      background: #f9fafb;
+    }
+
+    .contact-item i {
+      width: 38px;
+      height: 38px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #eef2ff;
+      border-radius: 50%;
+      font-size: 1rem;
+      color: #2563eb;
+    }
+
+    .contact-item a {
+      text-decoration: none;
+      color: #334155;
+      font-weight: 500;
+    }
+
+    .contact-item a:hover {
+      color: #2563eb;
+    }
+
+    .copy-btn {
+      cursor: pointer;
+      margin-left: 8px;
+      font-size: 0.7rem;
+      background: #f1f5f9;
+      padding: 4px 12px;
+      border-radius: 30px;
+      font-weight: 500;
+      transition: background 0.15s;
+    }
+
+    .copy-btn:hover {
+      background: #e2e8f0;
+    }
+
+    .info-card {
+      background: #f1f5f9;
+      padding: 2rem;
+      border-radius: 1.5rem;
+      max-width: 300px;
+      border: 1px solid #e2e8f0;
+      text-align: center;
+    }
+
+    .info-card i {
+      font-size: 2.5rem;
+      color: #3b82f6;
+    }
+
+    .info-card p {
+      margin-top: 1rem;
+      font-weight: 500;
+      color: #1e293b;
+    }
+
+    .info-card a {
+      display: inline-block;
+      margin-top: 1.5rem;
+      background: #2563eb;
+      color: white;
+      padding: 0.6rem 1.4rem;
+      border-radius: 40px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    .info-card a:hover {
+      background: #1d4ed8;
+    }
+
+    .copy-alert {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #0f172a;
+      color: white;
+      padding: 0.6rem 1.2rem;
+      border-radius: 40px;
+      font-size: 0.8rem;
+      opacity: 0;
+      transition: opacity 0.2s;
+      pointer-events: none;
+      z-index: 1000;
+      font-weight: 500;
+    }
+
+    .social-floating {
+      position: fixed;
+      left: 20px;
+      bottom: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      z-index: 99;
+    }
+
+    .social-floating a {
+      width: 42px;
+      height: 42px;
+      background: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #2563eb;
+      font-size: 1.2rem;
+      transition: all 0.15s;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+    }
+
+    .social-floating a:hover {
+      background: #2563eb;
+      color: white;
+      border-color: #2563eb;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 0;
+      color: #64748b;
+      font-size: 0.85rem;
+      background: #f8fafc;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 0 1.5rem;
+      }
+
+      .hero-content h1 {
+        font-size: 2.4rem;
+      }
+
+      .avatar-circle {
+        width: 200px;
+        height: 200px;
+      }
+
+      .section-title {
+        font-size: 1.9rem;
+      }
+
+      .nav-links {
+        gap: 1rem;
+      }
+
+      .social-floating {
+        display: none;
+      }
+
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Floating Social Links -->
+  <div class="social-floating">
+    <a href="https://github.com/Sub1sh" target="_blank" aria-label="GitHub">
+      <i class="fab fa-github"></i>
+    </a>
+
+    <a href="https://www.linkedin.com/in/subash-shrestha-a06958326/" target="_blank" aria-label="LinkedIn">
+      <i class="fab fa-linkedin-in"></i>
+    </a>
+
+    <a href="mailto:subashstha025@gmail" aria-label="Email">
+      <i class="fas fa-envelope"></i>
+    </a>
+  </div>
+
+  <div class="container">
+    <nav class="navbar">
+      <div class="logo">SUBASH<span> SHRESTHA</span></div>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Hero Section -->
+  <section id="home">
+    <div class="container hero">
+
+      <div class="hero-content">
+        <span class="hero-badge">
+          <i class="fas fa-laptop-code"></i>
+          Quality Assurance · Frontend & Mobile Developer
+        </span>
+
+        <h1>
+          Transforming ideas into
+          <span class="highlight">digital solutions</span>
+        </h1>
+
+        <div class="static-title">
+          Subash Shrestha · Quality Assurance · Flutter · .NET · JavaScript
+        </div>
+
+        <p>
+          Passionate IT professional with an interest in software quality
+          assurance, alongside experience in Flutter, modern JavaScript,
+          .NET Core, and cross-platform development. Focused on building
+          and testing clean, functional applications that solve real problems.
+        </p>
+
+        <div class="btn-group">
+          <a href="#projects" class="btn-primary">
+            <i class="fas fa-arrow-down"></i> Explore Work
+          </a>
+
+          <a href="https://github.com/Sub1sh" target="_blank" class="btn-outline">
+            <i class="fab fa-github"></i> GitHub Profile
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-avatar">
+        <div class="avatar-circle">
+          <img
+            id="profilePhoto"
+            src="pp.jpg"
+            alt="Subash Shrestha"
+            onerror="this.onerror=null; this.parentElement.innerHTML='<i class=\'fas fa-user-astronaut\'></i>';"
+          >
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <div class="container">
+
+      <h2 class="section-title">Tech Arsenal</h2>
+
+      <div class="skills-grid">
+
+        <!-- QA Skills -->
+        <span class="skill-card">
+          <i class="fas fa-vial"></i> Manual Testing
+        </span>
+
+        <span class="skill-card">
+          <i class="fas fa-clipboard-check"></i> Test Scenarios & Test Cases
+        </span>
+
+        <span class="skill-card">
+          <i class="fas fa-bug"></i> Bug Reporting
+        </span>
+
+        <span class="skill-card">
+          <i class="fas fa-check-double"></i> Functional Testing
+        </span>
+
+        <!-- Development Skills -->
+        <span class="skill-card">
+          <i class="fab fa-google"></i> Flutter
+        </span>
+
+        <span class="skill-card">
+          <i class="fab fa-js"></i> JavaScript / TypeScript
+        </span>
+
+        <span class="skill-card">
+          <i class="fab fa-microsoft"></i> .NET Core
+        </span>
+
+        <span class="skill-card">
+          <i class="fab fa-react"></i> React.js
+        </span>
+
+        <span class="skill-card">
+          <i class="fas fa-mobile-alt"></i> Cross-platform
+        </span>
+
+        <span class="skill-card">
+          <i class="fas fa-code-branch"></i> Git/GitHub
+        </span>
+
+        <span class="skill-card">
+          <i class="fas fa-database"></i> SQL/PostgreSQL
+        </span>
+
+        <span class="skill-card">
+          <i class="fab fa-figma"></i> UI/UX Design
+        </span>
+
+        <span class="skill-card">
+          <i class="fas fa-cloud"></i> RESTful APIs
+        </span>
+
+        <span class="skill-card">
+          <i class="fab fa-docker"></i> Docker
+        </span>
+
+      </div>
+
+      <div class="stats-grid">
+
+        <div class="stat-card">
+          <div class="stat-number">15+</div>
+          <div class="stat-label">Projects Completed</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-number">200+</div>
+          <div class="stat-label">Hours of Coding</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-number">10+</div>
+          <div class="stat-label">Technologies</div>
+        </div>
+
+      </div>
+
+      <div class="aspiring-note">
+        <i class="fas fa-rocket" style="color:#2563eb; margin-right:10px;"></i>
+
+        <strong>Currently Leveling Up:</strong>
+        Building skills in software testing and quality assurance while
+        deep diving into Flutter advanced patterns, .NET microservices,
+        and contributing to open-source. Open to QA and junior developer opportunities.
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <div class="container">
+
+      <h2 class="section-title">Featured Projects</h2>
+
+      <div class="projects-grid" id="projectsGrid">
+
+        <!-- Initial fallback projects -->
+        <div class="project-card">
+          <div class="project-img">
+            <i class="fab fa-flutter"></i>
+          </div>
+
+          <div class="project-info">
+            <h3>Flutter Weather App</h3>
+            <p>
+              Real-time weather application with BLoC state management,
+              OpenWeatherMap API, and smooth UI.
+            </p>
+
+            <div class="project-tags">
+              <span class="tag">Flutter</span>
+              <span class="tag">Dart</span>
+              <span class="tag">REST API</span>
+            </div>
+
+            <a href="https://github.com/Sub1sh" target="_blank" class="project-link">
+              View Code <i class="fab fa-github"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img">
+            <i class="fas fa-chalkboard-user"></i>
+          </div>
+
+          <div class="project-info">
+            <h3>.NET Task Manager API</h3>
+            <p>
+              Production-ready REST API using .NET 8, JWT auth,
+              Entity Framework Core, and Swagger docs.
+            </p>
+
+            <div class="project-tags">
+              <span class="tag">.NET 8</span>
+              <span class="tag">C#</span>
+              <span class="tag">SQL</span>
+            </div>
+
+            <a href="https://github.com/Sub1sh" target="_blank" class="project-link">
+              Explore API <i class="fab fa-github"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img">
+            <i class="fab fa-js"></i>
+          </div>
+
+          <div class="project-info">
+            <h3>AI Dashboard</h3>
+            <p>
+              Interactive analytics dashboard with real-time charts,
+              dark mode toggle, and responsive layout.
+            </p>
+
+            <div class="project-tags">
+              <span class="tag">React</span>
+              <span class="tag">Chart.js</span>
+              <span class="tag">Tailwind</span>
+            </div>
+
+            <a href="https://github.com/Sub1sh" target="_blank" class="project-link">
+              Live Demo <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Show All / Show Less Button -->
+      <div class="projects-toggle">
+        <button
+          id="toggleProjects"
+          class="btn-outline"
+          type="button"
+          style="cursor:pointer;"
+          hidden
+        >
+          Show All Projects
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Journey Section -->
+  <section id="journey">
+    <div class="container">
+
+      <h2 class="section-title">My Journey</h2>
+
+      <div class="exp-item">
+        <div class="exp-title">
+          Self-taught Developer & IT Graduate
+        </div>
+
+        <div class="exp-company">
+          <i class="fas fa-graduation-cap"></i>
+          Passion-driven learning · 2023 – Present
+        </div>
+
+        <p>
+          Dedicated 200+ hours mastering Flutter, .NET, and modern JavaScript.
+          Built 15+ personal projects, contributed to open-source, and
+          continuously push my boundaries. My GitHub showcases consistent
+          growth and real-world problem solving.
+        </p>
+
+        <div style="margin-top: 1rem; display: flex; flex-wrap: wrap; gap: 0.5rem;">
+          <span class="tag">
+            <i class="fas fa-check-circle"></i> 15+ Projects
+          </span>
+
+          <span class="tag">
+            <i class="fas fa-code-branch"></i> Active Contributor
+          </span>
+
+          <span class="tag">
+            <i class="fas fa-trophy"></i> Problem Solver
+          </span>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-title">Open for Opportunities</div>
+
+        <div class="exp-company">
+          <i class="fas fa-bullseye"></i>
+          QA · Junior Developer · Freelance
+        </div>
+
+        <p>
+          I bring enthusiasm, rapid learning ability, and a portfolio
+          of real projects. Looking for a team where I can contribute,
+          grow, and build impactful software.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+
+      <h2 class="section-title">Let's Connect</h2>
+
+      <div class="contact-flex">
+
+        <div class="contact-links">
+
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:subashstha025@gmail">
+              subashstha025@gmail
+            </a>
+          </div>
+
+          <div class="contact-item">
+            <i class="fab fa-github"></i>
+
+            <a href="https://github.com/Sub1sh" target="_blank">
+              github.com/Sub1sh
+            </a>
+
+            <span class="copy-btn" data-copy="github.com/Sub1sh">
+              <i class="far fa-copy"></i> copy
+            </span>
+          </div>
+
+          <div class="contact-item">
+            <i class="fab fa-linkedin"></i>
+
+            <a
+              href="https://www.linkedin.com/in/subash-shrestha-a06958326/"
+              target="_blank"
+            >
+              linkedin.com/in/subash-shrestha
+            </a>
+
+            <span
+              class="copy-btn"
+              data-copy="linkedin.com/in/subash-shrestha"
+            >
+              <i class="far fa-copy"></i> copy
+            </span>
+          </div>
+
+        </div>
+
+        <div class="info-card">
+          <i class="fas fa-hand-peace"></i>
+
+          <p>
+            Available for collaborations & opportunities!
+            Let's create something amazing together.
+          </p>
+
+          <a href="https://github.com/Sub1sh" target="_blank">
+            <i class="fab fa-github"></i> Explore My Work
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2025 Subash Shrestha — Built with modern web technologies</p>
+
+      <p style="margin-top: 0.5rem; font-size: 0.8rem;">
+        <i class="fas fa-code"></i>
+        Quality Assurance · Flutter · .NET · JavaScript |
+        Open for exciting opportunities
+      </p>
+    </div>
+  </footer>
+
+  <div id="copyToast" class="copy-alert">
+    Copied to clipboard ✓
+  </div>
+
+  <script>
+    // Clipboard functionality
+    function copyToClipboard(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text)
+          .then(showToast)
+          .catch(() => fallbackCopy(text));
+      } else {
+        fallbackCopy(text);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      document.body.appendChild(textarea);
+      textarea.select();
+      document.execCommand('copy');
+      document.body.removeChild(textarea);
+      showToast();
+    }
+
+    function showToast() {
+      const toast = document.getElementById('copyToast');
+      toast.style.opacity = '1';
+
+      setTimeout(() => {
+        toast.style.opacity = '0';
+      }, 1300);
+    }
+
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+
+        const text = btn.getAttribute('data-copy');
+
+        if (text) {
+          copyToClipboard(text);
+        }
+      });
+    });
+
+    // Smooth scroll navigation
+    document.querySelectorAll(
+      '.nav-links a, .btn-primary[href="#projects"], .btn-outline[href="#contact"]'
+    ).forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const href = this.getAttribute('href');
+
+        if (href && href.startsWith('#')) {
+          e.preventDefault();
+
+          const targetElement = document.querySelector(href);
+
+          if (targetElement) {
+            targetElement.scrollIntoView({
+              behavior: 'smooth',
+              block: 'start'
+            });
+          }
+        }
+      });
+    });
+
+    // GitHub Projects
+    async function fetchGitHubProjects() {
+      const grid = document.getElementById('projectsGrid');
+      const toggleBtn = document.getElementById('toggleProjects');
+
+      const username = 'Sub1sh';
+      const apiUrl =
+        `https://api.github.com/users/${username}/repos?sort=updated&per_page=100`;
+
+      let allRepos = [];
+      let showingAll = false;
+
+      try {
+        const response = await fetch(apiUrl);
+
+        if (!response.ok) {
+          throw new Error('GitHub API request failed');
+        }
+
+        const repos = await response.json();
+
+        // Exclude forked repositories and sort by most recently updated
+        allRepos = repos
+          .filter(repo => !repo.fork)
+          .sort(
+            (a, b) =>
+              new Date(b.updated_at) - new Date(a.updated_at)
+          );
+
+        if (allRepos.length === 0) {
+          grid.innerHTML = '<p>No public projects found.</p>';
+          toggleBtn.hidden = true;
+          return;
+        }
+
+        function renderProjects() {
+          const reposToShow = showingAll
+            ? allRepos
+            : allRepos.slice(0, 3);
+
+          grid.innerHTML = '';
+
+          reposToShow.forEach(repo => {
+            const card = document.createElement('div');
+            card.className = 'project-card';
+
+            const image = document.createElement('div');
+            image.className = 'project-img';
+            image.innerHTML = '<i class="fab fa-github"></i>';
+
+            const info = document.createElement('div');
+            info.className = 'project-info';
+
+            const title = document.createElement('h3');
+            title.textContent = repo.name;
+
+            const description = document.createElement('p');
+            description.textContent =
+              repo.description || 'No description provided.';
+
+            const tags = document.createElement('div');
+            tags.className = 'project-tags';
+
+            if (repo.language) {
+              const language = document.createElement('span');
+              language.className = 'tag';
+              language.textContent = repo.language;
+              tags.appendChild(language);
+            }
+
+            const visibility = document.createElement('span');
+            visibility.className = 'tag';
+            visibility.textContent = 'Public';
+            tags.appendChild(visibility);
+
+            const link = document.createElement('a');
+            link.className = 'project-link';
+            link.href = repo.html_url;
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            link.textContent = 'View on GitHub ';
+
+            const icon = document.createElement('i');
+            icon.className = 'fab fa-github';
+            link.appendChild(icon);
+
+            info.appendChild(title);
+            info.appendChild(description);
+            info.appendChild(tags);
+            info.appendChild(link);
+
+            card.appendChild(image);
+            card.appendChild(info);
+
+            grid.appendChild(card);
+          });
+
+          // Update button text
+          toggleBtn.textContent = showingAll
+            ? 'Show Less'
+            : 'Show All Projects';
+
+          // Hide button when there are 3 or fewer repositories
+          toggleBtn.hidden = allRepos.length <= 3;
+        }
+
+        // Initial display: latest 3 repositories
+        renderProjects();
+
+        // Show All / Show Less functionality
+        toggleBtn.addEventListener('click', () => {
+          showingAll = !showingAll;
+          renderProjects();
+
+          if (!showingAll) {
+            document.getElementById('projects').scrollIntoView({
+              behavior: 'smooth',
+              block: 'start'
+            });
+          }
+        });
+
+      } catch (error) {
+        console.error('Unable to load GitHub projects:', error);
+        // Keep the original fallback project cards if GitHub is unavailable.
+      }
+    }
+
+    fetchGitHubProjects();
+  </script>
+
+</body>
+</html>
